@@ -63,6 +63,6 @@ For privacy questions, data access requests or deletion requests, contact:
 
 **JAAT CO – Totally Rad Support**
 
-Email: Totallyradap@gmail.com
+Email: Totallyradapp@gmail.com
 
 Copyright © 2026 JAAT CO. All rights reserved.
